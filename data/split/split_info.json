@@ -1,0 +1,56 @@
+{
+  "metal": {
+    "total": 1179,
+    "train": 825,
+    "val": 235,
+    "test": 119
+  },
+  "paper": {
+    "total": 1644,
+    "train": 1150,
+    "val": 328,
+    "test": 166
+  },
+  "textile": {
+    "total": 7302,
+    "train": 5111,
+    "val": 1460,
+    "test": 731
+  },
+  "general_waste": {
+    "total": 834,
+    "train": 583,
+    "val": 166,
+    "test": 85
+  },
+  "hazardous": {
+    "total": 945,
+    "train": 661,
+    "val": 189,
+    "test": 95
+  },
+  "plastic": {
+    "total": 1347,
+    "train": 942,
+    "val": 269,
+    "test": 136
+  },
+  "cardboard": {
+    "total": 1294,
+    "train": 905,
+    "val": 258,
+    "test": 131
+  },
+  "organic": {
+    "total": 985,
+    "train": 689,
+    "val": 197,
+    "test": 99
+  },
+  "glass": {
+    "total": 2512,
+    "train": 1758,
+    "val": 502,
+    "test": 252
+  }
+}
