@@ -1,32 +1,12 @@
-# Core
-torch==2.3.0+cu121
-torchvision==0.18.0+cu121
-torchaudio==2.3.0+cu121
---extra-index-url https://download.pytorch.org/whl/cu121
-
-# YOLO
-ultralytics==8.2.50
-
-# Computer Vision
-opencv-python==4.10.0.84
-numpy==1.26.4
-pillow==10.4.0
-albumentations==1.4.8
-
-# Machine Learning
-scikit-learn==1.5.2
-matplotlib==3.9.2
-tqdm==4.66.5
-pandas==2.2.3
-tqdm==4.66.5
-PyYAML==6.0.2
-
-# (Opsional)
-#pycuda==2024.1
-
-
-
-matplotlib==3.9.2
-Pillow==10.4.0
-tqdm==4.66.5
-PyYAML==6.0.2
+torch --index-url https://download.pytorch.org/whl/cu121
+torchvision --index-url https://download.pytorch.org/whl/cu121
+torchaudio --index-url https://download.pytorch.org/whl/cu121
+ultralytics
+opencv-python
+numpy
+matplotlib
+scikit-learn
+Pillow
+tqdm
+seaborn
+streamlit
