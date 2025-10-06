@@ -1,0 +1,74 @@
+MIT License
+
+Copyright (c) 2025 Rizqullah - Smart Waste Classification System
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Additional Terms
+
+### Attribution
+When using this software in academic work, please cite:
+
+```
+Rizqullah (2025). Smart Waste Classification System: AI-Powered Waste Detection
+and Classification using YOLOv8 + ResNet50. GitHub repository.
+```
+
+### Commercial Use
+This software is free for commercial use under the MIT License terms.
+However, we appreciate attribution and would love to hear about your
+implementations.
+
+### Dataset License
+Please note that the datasets used for training (Kaggle Garbage Classification
+and TrashNet) may have their own licensing terms. Users are responsible for
+complying with the original dataset licenses.
+
+### Model License
+The trained models included in this repository are licensed under the same
+MIT License terms as the software code.
+
+---
+
+## Disclaimer
+
+This AI system is designed for educational and research purposes. While it
+achieves high accuracy (97.52%), it should not be the sole basis for
+critical waste management decisions. Always verify classifications and
+follow local waste disposal regulations.
+
+The authors are not liable for any environmental impact, regulatory
+violations, or other consequences arising from the use of this system.
+
+---
+
+## Third-Party Licenses
+
+This software incorporates several third-party libraries:
+
+- **PyTorch**: BSD License
+- **Ultralytics (YOLOv8)**: AGPL-3.0 License
+- **OpenCV**: Apache 2.0 License
+- **Streamlit**: Apache 2.0 License
+- **NumPy**: BSD License
+- **Matplotlib**: Matplotlib License (BSD-compatible)
+
+Please refer to the individual libraries' license files for complete terms.
